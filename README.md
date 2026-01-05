@@ -1,4 +1,3 @@
-```md
 # Cauchy-Type Functional Equation Generator
 
 This program generates functional equations that characterize monomials  
@@ -64,5 +63,6 @@ m = 3: -f(x-y) + 3*f(x) - 3*f(x+y) + f(x+2y) = 6 * f(y)
 ```
 Note \(m = 1)\ is Cauchy's functional equation.
 ---
+
 
 
